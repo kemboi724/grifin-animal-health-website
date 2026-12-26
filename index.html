@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grifin Kipkemboi - Animal Health Services</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f3f6f4; color: #18372b; }
+    header, section, footer { max-width: 900px; margin: auto; padding: 20px; }
+    .card, .service, .checker, .contact { background: white; padding: 18px; margin: 12px 0; border-radius: 12px; box-shadow: 0 2px 8px #0001; }
+    .service { display: inline-block; width: calc(33.333% - 12px); vertical-align: top; margin-right: 8px; }
+    .skill { display: inline-block; background: #dff2e5; padding: 7px 10px; margin: 4px; border-radius: 20px; }
+    .price { font-weight: bold; color: #087443; }
+    .btn, button { border: 0; border-radius: 8px; padding: 10px 14px; background: #087443; color: white; cursor: pointer; }
+    .y { background: #f2b51d; color: #18372b; }
+    input, textarea, select { width: 100%; margin: 6px 0; padding: 10px; border: 1px solid #bbb; border-radius: 8px; }
+    .wa { position: fixed; right: 20px; bottom: 20px; background: #25d366; color: white; width: 56px; height: 56px; border-radius: 50%; text-align: center; line-height: 56px; font-size: 28px; text-decoration: none; }
+    footer { text-align: center; }
+    @media (max-width: 700px) { .service { width: 100%; margin-right: 0; } }
+  </style>
+</head>
+<body>
+<header><h1>Grifin Kipkemboi</h1></header>
+<section><h2>About Me</h2><div class="card"><p style="font-size:14px;">I am studying <b>Diploma in Animal Health and Production</b> at <b>Heha Institution</b>. On attachment April-July 2026 at County Vet Office.<br><br><b>Goal:</b> Become a trusted Vet Officer in Uasin Gishu.</p><div><span class="skill">🐄 Treatment</span><span class="skill">💉 Vaccination</span><span class="skill">🪱 Deworming</span><span class="skill">🐔 Poultry</span></div></div>
+<h2>My Services</h2>
+<div class="service"><div style="font-size:30px;">💉</div><h3>Vaccination</h3><p style="font-size:13px;">FMD, Lumpy Skin, Newcastle</p><div class="price">From Ksh 100 / animal</div><br><button class="btn y" onclick="book('Vaccination')">Book Now</button></div>
+<div class="service"><div style="font-size:30px;">🪱</div><h3>Deworming & Spraying</h3><p style="font-size:13px;">Deworming, tick control</p><div class="price">From Ksh 150 / animal</div><br><button class="btn y" onclick="book('Deworming')">Book Now</button></div>
+<div class="service"><div style="font-size:30px;">🩺</div><h3>Animal Check-up</h3><p style="font-size:13px;">Health check, farm visit</p><div class="price">From Ksh 300 / visit</div><br><button class="btn y" onclick="book('Check-up')">Book Now</button></div>
+<div class="checker"><h3>🔍 Disease Checker</h3><p style="font-size:13px;">Type symptom e.g. mastitis, hot, worms</p><input id="search" placeholder="Type here... e.g. mastitis, hot cow, worms" oninput="liveCheck()"><select id="s" onchange="check()"><option value="">-- OR Choose Symptom --</option><option value="mastitis">Udder Swollen / Hard / Hot Milk + Clots (Mastitis)</option><option value="fever">High Fever + Hot Body + Not Eating</option><option value="worms">Worms / Thin / Big Stomach / Diarrhea</option><option value="diarrhea">Diarrhea / Bloody Stool</option><option value="cough">Coughing + Hard Breathing</option><option value="skin">Skin Sores / Itching / Lumps</option><option value="limp">Limping / Swollen Leg / Blisters</option><option value="ecf">Fever + Swollen Lymph + Ticks (ECF)</option></select><button onclick="check()">CHECK NOW</button><div id="r" style="background:#fff;color:#000;padding:12px;border-radius:10px;margin-top:8px;display:none;text-align:left;font-size:14px;"></div></div>
+</section>
+<section><div class="contact"><h2>📞 Contact Me</h2><input id="n" placeholder="Your Name"><input id="p" placeholder="Your Phone"><textarea id="m" rows="3" placeholder="What do you need?"></textarea><button onclick="send()">Send on WhatsApp 💬</button><p style="text-align:center;margin-top:10px;font-size:13px;">📞 0141 992 929 • Eldoret, Kenya • Heha Institution • Diploma Student</p></div></section>
+<footer>© 2026 Grifin Kipkemboi • Diploma in Animal Health & Production • Heha Institution • Made with ❤️ in Eldoret</footer>
+<a class="wa" href="https://wa.me/254141992929">💬</a>
+<script>
+function wa(t){window.open("https://wa.me/254141992929?text="+encodeURIComponent(t),"_blank")}
+function book(s){document.getElementById('m').value="Hi Grifin, I want to book: "+s;window.scrollTo({top:9999,behavior:'smooth'});alert("✅ "+s+" selected! Fill name below.")}
+function show(txt){let b=document.getElementById('r');b.style.display='block';b.innerHTML=txt}
+function liveCheck(){let v=document.getElementById('search').value.toLowerCase();if(v.includes('mastitis')||v.includes('udder')||v.includes('milk')||v.includes('clot')){show("<b>🦠 MASTITIS</b><br>Udder hot, hard, swollen, milk with clots / blood.<br><b>Do:</b> Milk out infected quarter, keep clean, cold compress, CALL VET for antibiotics. Do NOT drink that milk.");}else if(v.includes('hot')||v.includes('fever')){show("<b>🌡️ FEVER - Possible ECF / Anaplasmosis</b><br>Cow hot, not eating, dull.<br><b>Do:</b> Check ticks, take temperature, isolate, CALL VET for blood test FAST.");}else if(v.includes('worm')||v.includes('thin')){show("<b>🪱 WORMS</b><br>Thin, big stomach, diarrhea, pale eyes.<br><b>Do:</b> Deworm with correct dose by weight, give clean water, improve feed.");}}
+function check(){let v=document.getElementById('s').value;let d={mastitis:"<b>🦠 MASTITIS</b><br>Udder hot, hard, swollen, milk with clots.<br><b>Do:</b> Milk out bad quarter, keep shed clean, CALL VET for treatment. Do NOT sell that milk.",fever:"<b>🌡️ FEVER - ECF / Anaplasmosis</b><br>Cow hot, not eating, dull.<br><b>Do:</b> Check ticks, isolate, CALL VET for blood test.",worms:"<b>🪱 WORMS</b><br>Thin, big stomach, diarrhea.<br><b>Do:</b> Deworm by weight, clean water, good feed.",diarrhea:"<b>Coccidiosis / Worms</b><br>Give ORS, keep shed dry, deworm.",cough:"<b>Pneumonia / CBPP</b><br>Isolate, keep warm, Vet check lungs.",skin:"<b>Mange / Lumpy Skin</b><br>Clean wound, check ticks.",limp:"<b>Foot & Mouth</b><br>STOP moving animals, report to County Vet FAST.",ecf:"<b>East Coast Fever (ECF)</b><br>Fever + swollen lymph + ticks.<br><b>Do:</b> Spray ticks, CALL VET immediately - ECF kills fast."};if(v) show(d[v])}
+function send(){let n=document.getElementById('n').value||"Farmer";let m=document.getElementById('m').value||"I need help with my animals.";wa("Hi Grifin, I'm "+n+". "+m)}
+</script></body></html>
