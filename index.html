@@ -3,128 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grifin Kipkemboi | Animal Health & Production</title>
+<meta name="description" content="Griffin Animal Health & Production — animal health and farm support in Kenya.">
+<title>Griffin Animal Health &amp; Production</title>
 <style>
-:root{--green:#087f5b;--deep:#064e3b;--lime:#d9f99d;--orange:#f97316;--ink:#17332b;--muted:#52665e;--paper:#f5fbf7;--white:#fff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.65}
-header{background:linear-gradient(125deg,#064e3b,#0f9b6c);color:white;padding:18px 6%}
-nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-.brand{font-weight:900;font-size:21px}
-nav a{color:white;text-decoration:none;font-weight:700;margin:0 8px}
-.hero{background:linear-gradient(130deg,#064e3b 0%,#087f5b 58%,#65a30d 100%);color:white;padding:76px 6% 82px}
-.hero-inner{max-width:1100px;margin:auto}
-.tag{display:inline-block;background:#d9f99d;color:#17452f;padding:7px 16px;border-radius:30px;font-size:15px;font-weight:800}
-h1{font-size:clamp(38px,7vw,68px);line-height:1.08;margin:22px 0 18px;max-width:850px}
-.hero p{font-size:clamp(19px,2.5vw,23px);max-width:720px;color:#e7fff3}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:14px 23px;border-radius:12px;background:var(--orange);color:white;text-decoration:none;font-weight:800;font-size:18px}
-.btn.light{background:white;color:var(--deep)}
-.animal-strip{font-size:42px;letter-spacing:10px;margin-top:34px}
-section{max-width:1100px;margin:0 auto;padding:62px 6%}
-.section-title{text-align:center;margin-bottom:34px}
-.section-title h2{font-size:clamp(30px,5vw,43px);color:var(--deep);margin:0 0 8px}
-.section-title p{color:var(--muted);font-size:18px;margin:0}
-.about{background:white;border-radius:22px;padding:30px;box-shadow:0 8px 28px #0b513015}
-.about p{font-size:19px}
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.pill{background:#e5f7ed;color:#075b40;border:1px solid #b9e8cd;padding:9px 14px;border-radius:25px;font-weight:700}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:white;border-radius:20px;padding:25px;border:1px solid #dceee3;box-shadow:0 8px 22px #0b51300d}
-.card .emoji{font-size:45px}
-.card h3{font-size:24px;color:var(--deep);margin:8px 0}
-.card p{color:var(--muted);margin:8px 0}
-.notice{background:#fff7e8;border-left:6px solid var(--orange);padding:22px;border-radius:12px;margin-top:25px}
-.notice strong{color:#9a3412}
-.checker{background:linear-gradient(135deg,#e8fff1,#eaf4ff);border:2px solid #c6ebd5;border-radius:22px;padding:28px}
-.checker h2{font-size:clamp(27px,4vw,38px);color:var(--deep);margin-top:0}
-.checker label{display:block;font-weight:800;margin:15px 0 7px}
-select{width:100%;padding:15px;border:2px solid #b9d9c7;border-radius:12px;font-size:17px;background:white;color:var(--ink)}
-#result{margin-top:18px;padding:18px;border-radius:12px;background:white;display:none;font-weight:600}
-.contact{background:var(--deep);color:white;border-radius:22px;padding:34px;text-align:center}
-.contact h2{font-size:clamp(30px,5vw,42px);margin:0 0 10px}
-.contact p{font-size:19px;color:#e0fff0}
-.contact .btn{margin-top:12px}
-footer{text-align:center;padding:26px 6%;background:#032f25;color:#d8f5e5;font-size:15px}
-@media(max-width:600px){header{padding:15px 5%}nav{align-items:flex-start}nav div:last-child{width:100%}nav a{margin:0 12px 0 0;font-size:16px}.hero{padding:55px 6%}.animal-strip{font-size:34px;letter-spacing:5px}section{padding:45px 5%}.about,.checker,.contact{padding:22px}.btn{width:100%;text-align:center}}
+:root{--green:#087f3e;--deep:#064b2a;--lime:#d9f99d;--gold:#ffbd22;--ink:#172b21;--muted:#607267;--paper:#f5faf5;--white:#fff;--blue:#e8f2ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:17px}
+a{color:inherit}.topbar{background:var(--deep);color:white;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700}.topbar a{text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}header{background:white;box-shadow:0 3px 14px #1232;position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0;flex-wrap:wrap}.brand{font-size:clamp(20px,3vw,29px);font-weight:900;color:var(--deep);line-height:1.1}.brand small{display:block;font-size:13px;color:var(--muted);font-weight:700}.links{display:flex;gap:8px;flex-wrap:wrap}.links a{padding:9px 13px;border-radius:22px;text-decoration:none;font-weight:700;background:#edf4ef}.links a:hover,.links a:focus{background:var(--green);color:white}.hero{background:linear-gradient(90deg,#063f25eF 0%,#064b2ac9 48%,#064b2a22 100%),url('vet-farm-hero.png') center/cover;color:white;min-height:440px;display:flex;align-items:center}.hero-content{padding:65px 0;max-width:620px}.eyebrow{display:inline-block;background:var(--lime);color:var(--deep);font-weight:900;border-radius:30px;padding:6px 14px}.hero h1{font-size:clamp(37px,6vw,65px);line-height:1.05;margin:17px 0}.hero p{font-size:clamp(18px,2.4vw,23px);max-width:560px}.btn{display:inline-block;border:0;border-radius:30px;background:var(--gold);color:#1c2a12;text-decoration:none;font-weight:900;padding:13px 22px;margin:8px 8px 0 0;cursor:pointer}.btn.green{background:#0a9a4b;color:white}.section{padding:54px 0}.section h2{font-size:clamp(28px,4vw,40px);color:var(--deep);margin:0 0 8px}.lead{color:var(--muted);margin:0 0 25px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px}.card{background:white;border-radius:18px;padding:22px;box-shadow:0 6px 22px #0a48200f;border:1px solid #dceadd}.card .emoji{font-size:34px}.card h3{color:var(--deep);margin:8px 0}.price{display:inline-block;background:var(--gold);padding:6px 12px;border-radius:12px;font-weight:900;color:#352600}.pricing{background:linear-gradient(135deg,#e8f8e9,#fff7d8);border-block:1px solid #d6e8d5}.price-table{width:100%;border-collapse:collapse;background:white;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #1231}.price-table th,.price-table td{text-align:left;padding:14px 16px;border-bottom:1px solid #e5eee5}.price-table th{background:var(--deep);color:white}.price-table td:last-child{font-weight:900;color:var(--deep);white-space:nowrap}.note{font-size:14px;color:var(--muted);margin-top:14px}.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}.booking-box{background:white;padding:24px;border-radius:20px;box-shadow:0 8px 28px #1232;border:1px solid #dbe8dd}label{display:block;font-weight:700;margin:12px 0 5px}input,select,textarea{width:100%;padding:13px;border:1px solid #b8cbbd;border-radius:10px;font:inherit;background:#fbfdfb}textarea{min-height:95px;resize:vertical}.booking-box button{width:100%;font:inherit}.contact{background:var(--deep);color:white}.contact h2{color:white}.contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.contact-card{background:#ffffff14;border:1px solid #ffffff40;border-radius:15px;padding:18px}.contact-card a{font-weight:900;color:var(--lime)}footer{background:#032c19;color:#e7f4e9;text-align:center;padding:20px}.fine{font-size:13px;color:#d1e2d5}
+@media(max-width:700px){.booking-grid{grid-template-columns:1fr}.hero{min-height:430px;background-position:58% center}.hero-content{padding:48px 0}.price-table td,.price-table th{padding:11px 9px;font-size:15px}}
 </style>
 </head>
 <body>
-<header>
-<nav>
-<div class="brand">🐄 GRIFlN KIPKEMBOI</div>
-<div><a href="#about">About</a><a href="#interests">Interests</a><a href="#care">Animal care</a><a href="#contact">Contact</a></div>
-</nav>
-</header>
-<div class="hero">
-<div class="hero-inner">
-<span class="tag">ANIMAL HEALTH & PRODUCTION • ELDORET, KENYA</span>
-<h1>Learning today.<br>Improving animal health tomorrow.</h1>
-<p>Welcome! I am Grifin Kipkemboi, a Diploma student in Animal Health and Production at Heha Institution. I am growing my knowledge and practical skills to support healthier animals and stronger farming communities.</p>
-<div class="actions"><a class="btn" href="#about">Discover my journey</a><a class="btn light" href="#contact">Contact me</a></div>
-<div class="animal-strip">🐄 🐐 🐔 🐑</div>
-</div>
-</div>
-<section id="about">
-<div class="section-title"><h2>About me</h2><p>My studies, goals and interests</p></div>
-<div class="about">
-<p>I am studying for a Diploma in Animal Health and Production at Heha Institution. I am interested in responsible animal care, disease prevention, livestock health and poultry production.</p>
-<p><strong>My goal:</strong> To become a trusted animal health professional serving communities in Uasin Gishu and beyond.</p>
-<div class="pills"><span class="pill">🎓 Diploma student</span><span class="pill">📍 Eldoret, Kenya</span><span class="pill">🐄 Livestock health</span><span class="pill">🐔 Poultry production</span></div>
-</div>
-</section>
-<section id="interests">
-<div class="section-title"><h2>My areas of interest</h2><p>Knowledge and practical skills I am developing</p></div>
-<div class="cards">
-<div class="card"><div class="emoji">💉</div><h3>Vaccination</h3><p>Learning about livestock and poultry vaccination programmes, disease prevention and biosecurity.</p></div>
-<div class="card"><div class="emoji">🪱</div><h3>Parasite control</h3><p>Interested in responsible parasite prevention, tick control and good farm management.</p></div>
-<div class="card"><div class="emoji">🩺</div><h3>Animal health checks</h3><p>Developing skills to observe animal health, recognise warning signs and seek professional support.</p></div>
-<div class="card"><div class="emoji">🐔</div><h3>Poultry production</h3><p>Learning about good poultry care, flock health, hygiene and productive farm practices.</p></div>
-</div>
-</section>
-<section id="care">
-<div class="section-title"><h2>Responsible animal care</h2><p>Recognise warning signs and seek qualified help</p></div>
-<div class="checker">
-<h2>🔎 Animal health warning guide</h2>
-<p>Choose a sign below to see a safe next step. This guide does not diagnose disease.</p>
-<label for="symptom">What have you noticed?</label>
-<select id="symptom">
-<option value="">Choose a warning sign</option>
-<option value="weak">Very weak, unable to stand, or not eating</option>
-<option value="breath">Difficulty breathing or severe bleeding</option>
-<option value="diarrhoea">Severe or bloody diarrhoea</option>
-<option value="skin">Unusual blisters, skin sores or lumps</option>
-<option value="deaths">Sudden or unexplained animal deaths</option>
-</select>
-<button class="btn" style="border:0;margin-top:18px;cursor:pointer" onclick="showAdvice()">Show safe next step</button>
-<div id="result" role="status"></div>
-</div>
-<div class="notice"><strong>Important student notice:</strong> This is an educational student portfolio, not a veterinary clinic. Diagnosis, prescribing, treatment and vaccination must be provided by appropriately qualified and authorised veterinary professionals. Contact a qualified veterinary professional or your County Veterinary Office promptly if an animal is seriously unwell. Do not move animals suspected of having a contagious disease; seek official instructions.</div>
-</section>
-<section id="contact">
-<div class="contact">
-<h2>Let's connect! 📞</h2>
-<p>Thank you for visiting my portfolio. I welcome constructive feedback, learning opportunities and professional connections.</p>
-<p><strong>Eldoret, Kenya • Heha Institution</strong></p>
-<a class="btn" href="https://wa.me/254141992929">Message me on WhatsApp</a>
-</div>
-</section>
-<footer>© 2026 Grifin Kipkemboi • Diploma student in Animal Health & Production • Heha Institution • Eldoret, Kenya</footer>
+<div class="topbar"><span>📞 <a href="tel:0141992929">0141 992 929</a></span><span>💬 <a href="https://wa.me/254141992929" target="_blank" rel="noopener">WhatsApp us</a></span><span>Healthy Animals • Prosperous Farmers 🌿</span></div>
+<header><div class="wrap nav"><div class="brand">🐄 GRIFFIN <small>ANIMAL HEALTH &amp; PRODUCTION</small></div><nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#booking">Bookings</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content"><span class="eyebrow">YOUR ANIMAL HEALTH, OUR PRIORITY</span><h1>Healthy Animals.<br>Stronger Farms.</h1><p>Animal health support, preventive care and practical farm services for healthier, more productive livestock.</p><a class="btn green" href="#booking">🐾 Book a service</a><a class="btn" href="https://wa.me/254141992929" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></section>
+<section class="section" id="services"><div class="wrap"><h2>Our Services</h2><p class="lead">Explore our animal health and farm support services.</p><div class="cards">
+<div class="card"><div class="emoji">🐄</div><h3>Animal health examination</h3><p>General animal health assessment and advice.</p><span class="price">From KSh 500</span></div>
+<div class="card"><div class="emoji">💉</div><h3>Vaccination</h3><p>Vaccination service, subject to animal and vaccine requirements.</p><span class="price">From KSh 300</span></div>
+<div class="card"><div class="emoji">🪱</div><h3>Deworming</h3><p>Parasite-control support based on the animal's needs.</p><span class="price">From KSh 300</span></div>
+<div class="card"><div class="emoji">🩹</div><h3>Wound dressing</h3><p>Wound care and follow-up guidance.</p><span class="price">From KSh 500</span></div>
+<div class="card"><div class="emoji">🐐</div><h3>Pregnancy diagnosis</h3><p>Pregnancy checking for eligible livestock.</p><span class="price">From KSh 1,000</span></div>
+<div class="card"><div class="emoji">🚜</div><h3>Farm visit</h3><p>On-farm consultation and animal health support.</p><span class="price">KSh 1,000</span></div>
+</div></div></section>
+<section class="section pricing" id="prices"><div class="wrap"><h2>Our Price List 🏷️</h2><p class="lead">Clear starting prices in Kenyan shillings.</p><table class="price-table"><thead><tr><th>Service</th><th>Starting price</th></tr></thead><tbody><tr><td>Farm visit</td><td>KSh 1,000</td></tr><tr><td>Animal health examination</td><td>KSh 500</td></tr><tr><td>Deworming</td><td>From KSh 300</td></tr><tr><td>Vaccination</td><td>From KSh 300</td></tr><tr><td>Wound dressing</td><td>From KSh 500</td></tr><tr><td>Pregnancy diagnosis</td><td>From KSh 1,000</td></tr></tbody></table><p class="note">Prices are indicative starting rates. Final charges may vary by animal type, number of animals, medicines, supplies and travel distance. Confirm the quote before service.</p></div></section>
+<section class="section" id="booking"><div class="wrap booking-grid"><div><h2>Book a Service 📅</h2><p class="lead">Send a booking request through WhatsApp. We will reply to confirm availability and the final price.</p><div class="card"><h3>How booking works</h3><p>1. Enter your contact and animal details.</p><p>2. Choose the service and preferred date.</p><p>3. Tap “Send booking request”. WhatsApp opens with your details ready to send.</p><p class="note">Your request is not confirmed until you receive a reply.</p></div></div>
+<form class="booking-box" id="bookingForm"><label for="customer">Your name</label><input id="customer" name="customer" autocomplete="name" required placeholder="Enter your name"><label for="phone">Your phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="e.g. 07xx xxx xxx"><label for="animal">Animal type</label><select id="animal" name="animal" required><option value="">Choose animal</option><option>Cattle</option><option>Goat / Sheep</option><option>Poultry</option><option>Other</option></select><label for="service">Service needed</label><select id="service" name="service" required><option value="">Choose service</option><option>Farm visit — KSh 1,000</option><option>Animal health examination — KSh 500</option><option>Deworming — from KSh 300</option><option>Vaccination — from KSh 300</option><option>Wound dressing — from KSh 500</option><option>Pregnancy diagnosis — from KSh 1,000</option></select><label for="date">Preferred date</label><input id="date" name="date" type="date" required><label for="location">Farm / area location</label><input id="location" name="location" required placeholder="Town, village or area"><label for="details">Additional details (optional)</label><textarea id="details" name="details" placeholder="Number of animals or any helpful details"></textarea><button class="btn green" type="submit">📲 Send booking request on WhatsApp</button></form></div></section>
+<section class="section contact" id="contact"><div class="wrap"><h2>Contact Griffin</h2><p>For enquiries and booking requests, get in touch.</p><div class="contact-cards"><div class="contact-card">📞 <strong>Call us</strong><br><a href="tel:0141992929">0141 992 929</a></div><div class="contact-card">💬 <strong>WhatsApp</strong><br><a href="https://wa.me/254141992929" target="_blank" rel="noopener">Chat with us</a></div><div class="contact-card">📍 <strong>Service area</strong><br>Kenya — confirm your area when booking.</div></div></div></section>
+</main><footer><strong>🐾 Griffin Animal Health &amp; Production</strong><p>Healthy Animals • Prosperous Farmers</p><div class="fine">© 2026 Griffin Animal Health &amp; Production. All rights reserved.</div></footer>
 <script>
-function showAdvice(){
- const v=document.getElementById('symptom').value;
- const r=document.getElementById('result');
- const advice={
- weak:'Contact a qualified veterinary professional promptly. Keep the animal calm and do not force food or water.',
- breath:'This may be an emergency. Contact a qualified veterinary professional immediately.',
- diarrhoea:'Seek veterinary advice promptly, especially if there is blood, weakness or dehydration. Keep clean water available if the animal can drink normally.',
- skin:'Avoid handling lesions unnecessarily and contact your County Veterinary Office or a qualified veterinary professional for advice.',
- deaths:'Do not move animals or carcasses. Keep people and other animals away and contact the County Veterinary Office immediately.'
- };
- r.style.display='block';
- r.textContent=advice[v]||'Please choose a warning sign first.';
-}
+document.getElementById('bookingForm').addEventListener('submit',function(e){e.preventDefault();const f=new FormData(this);const msg=["Hello Griffin Animal Health, I would like to request a booking.","Name: "+f.get('customer'),"My phone: "+f.get('phone'),"Animal: "+f.get('animal'),"Service: "+f.get('service'),"Preferred date: "+f.get('date'),"Location: "+f.get('location'),"Additional details: "+(f.get('details')||'None'),"Please confirm availability and final charges. Thank you."].join("\n");window.open('https://wa.me/254141992929?text='+encodeURIComponent(msg),'_blank','noopener');});
 </script>
-</body>
-</html>
+</body></html>
